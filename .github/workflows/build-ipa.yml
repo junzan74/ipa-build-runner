@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-14        # macOS + Xcode 环境（私有仓库每月 2000 分钟免费额度）
+    runs-on: macos-latest        # macOS + Xcode 环境（私有仓库每月 2000 分钟免费额度）
     timeout-minutes: 45
     steps:
       - name: Checkout source
